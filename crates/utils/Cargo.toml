@@ -1,0 +1,29 @@
+[package]
+name = "rust-test-utils"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+regex.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+log.workspace = true
+anyhow.workspace = true
+
+[build-dependencies]
+cc = "1.0"
+chrono.workspace = true
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bin]]
+name = "test-utils-cli"
+path = "src/bin/test-utils-cli.rs"
+
+[profile.test]
+opt-level = 3

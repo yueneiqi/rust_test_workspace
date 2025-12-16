@@ -1,0 +1,14 @@
+[package]
+name = "rust-test-demo"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+rust-test-cli = { path = "../../crates/cli", version = "0.1.0" }
+rust-test-shared = { path = "../../crates/shared", version = "0.1.0" }
+
+[[bin]]
+name = "demo"
+path = "src/main.rs"
